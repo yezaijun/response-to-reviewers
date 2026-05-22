@@ -1,0 +1,4 @@
+interface:
+  display_name: "审稿意见回复"
+  short_description: "生成返修回复并维护 LaTeX 行号引用"
+  default_prompt: "使用 $response-to-reviewers 处理审稿意见，并生成逐条返修回复。"
